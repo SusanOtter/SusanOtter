@@ -1,16 +1,20 @@
-## Hi there 👋
+# Howdy, I'm SusanOtter 📷
 
-<!--
-**SusanOtter/SusanOtter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer · SQL & PostgreSQL
 
-Here are some ideas to get you started:
+> Hey all — ML engineer · Python & FastAPI · Finnish & Swedish speaker · woodworking 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Dart, TypeScript & React, Julia, Python, Go & Rust, Rust, SQL & PostgreSQL
+
+### Quick intro
+
+- ⚡ Big on baking bread
+- 💬 Ask me about self-hosting
+- 🌱 Learning Dutch and Slovak
+
+### Beyond code
+
+- Loves violin and open source
+- Usually outside when the weather cooperates
+
+_Always happy to talk shop._
